@@ -1,6 +1,7 @@
 data-samples/
 work-dir/
 .venv/
+venv.nosync/
 __pycache__/
 *.py[cod]
 *.egg-info/
